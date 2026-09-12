@@ -22,6 +22,16 @@
         <Description>Autosplitting, autostarting, autoresetting, and other in-game information by daltone_21</Description>
     </AutoSplitter>
     <AutoSplitter>
+  <Games>
+    <Game>Fatal Frame: Mask of the Lunar Eclipse</Game>
+  </Games>
+  <URLs>
+    <URL>https://raw.githubusercontent.com/matheuspereira122/fatal-frame-4-autosplit/refs/heads/main/FatalFrame4.asl?token=GHSAT0AAAAAAEIZNMEXRVBFEWAYSZVOP6IA2VFLMFA</URL>
+  </URLs>
+  <Type>Script</Type>
+  <Description>Automatic IGT reading, timer start, chapter splits and reset support for Fatal Frame: Mask of the Lunar Eclipse.</Description>
+    </AutoSplitter>
+    <AutoSplitter>
         <Games>
             <Game>Ready or Not</Game>
         </Games>
